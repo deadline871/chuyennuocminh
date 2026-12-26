@@ -2,7 +2,7 @@
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chuyện nước mình</title>
-<meta name="description" content="Ứng dụng truyện lịch sử Việt Nam để ba mẹ đọc cho bé 6-8 tuổi trước giờ ngủ. Chọn truyện Thánh Gióng, Hai Bà Trưng, Ngô Quyền hoặc Trần Quốc Toản, lật từng trang có tranh, xem gợi ý trò chuyện, bật đèn ngủ, giải câu đố rồi chúc bé ngủ ngon. Tranh phẳng nhiều màu. Còn gọi là sách truyện điện tử, truyện kể đêm khuya, app kể chuyện lịch sử.">
+<meta name="description" content="Ứng dụng truyện lịch sử Việt Nam để ba mẹ đọc cho bé 6-8 tuổi trước giờ ngủ. Chọn truyện Thánh Gióng, Hai Bà Trưng, Ngô Quyền, Trần Quốc Toản, Kim Đồng hoặc Điện Biên Phủ, lật từng trang có tranh, xem gợi ý trò chuyện, bật đèn ngủ, giải câu đố rồi chúc bé ngủ ngon. Tranh phẳng nhiều màu. Còn gọi là sách truyện điện tử, truyện kể đêm khuya, app kể chuyện lịch sử.">
 <meta property="og:title" content="Chuyện nước mình"><meta property="og:description" content="Truyện lịch sử Việt Nam ba mẹ đọc cho con mỗi tối"><meta property="og:image" content="https://chuyennuocminh.ap.vn/anh-bia.png"><meta property="og:url" content="https://chuyennuocminh.ap.vn/"><meta property="og:type" content="website">
 <link rel="canonical" href="https://chuyennuocminh.ap.vn/"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#101d4a">
 <style>
@@ -56,7 +56,7 @@ details{border-top:2px solid var(--soft);padding-top:10px;font-size:16px}summary
 </style>
 <section id="home"><div id="hero"><div><h1>Chuyện nước mình</h1><p>Truyện lịch sử ba mẹ đọc cho con mỗi tối</p></div></div>
 <div id="shelf"><div id="bar"><h2>Tối nay mình đọc gì?</h2><button class="lamp" aria-pressed="false">Bật đèn ngủ</button></div><div id="cards"></div>
-<div id="soon"><p><b>Sắp có:</b> Kim Đồng, Chiến thắng Điện Biên Phủ.</p><p>Bản dùng thử, nội dung chưa được giáo viên lịch sử duyệt.</p></div></div></section>
+<div id="soon"><p><b>Sắp có:</b> Đinh Bộ Lĩnh và cờ lau, Quang Trung đại phá quân Thanh.</p><p>Bản dùng thử, nội dung chưa được giáo viên lịch sử duyệt.</p><p>Giọng đọc bằng máy: Piper, dữ liệu VAIS-1000 (CC BY 4.0).</p></div></div></section>
 <main id="read" hidden><div id="pic"></div><section id="panel">
 <div class="top"><button id="exit">Tủ truyện</button><button class="lamp" aria-pressed="false">Bật đèn ngủ</button></div>
 <div id="dots" aria-hidden="true"></div>
@@ -64,7 +64,9 @@ details{border-top:2px solid var(--soft);padding-top:10px;font-size:16px}summary
 <p id="msg" role="status"></p>
 <nav><button id="back">Trước</button><button id="voice" aria-pressed="false">Máy đọc</button><button id="next" class="go">Tiếp</button></nav>
 </section></main>
+<script src="giong/moc.js"></script>
 <script src="truyen2.js"></script>
+<script src="truyen3.js"></script>
 <script>{
 const $=i=>document.getElementById(i);
 /* ---------- Tranh ---------- */
@@ -147,7 +149,7 @@ return svg('Ba và con ngồi trên giường, vừa gấp cuốn truyện lại
 <g transform="translate(458 390)rotate(-7)scale(.8)"><path d="M-56 20Q-58-54-22-70H22Q58-54 56 20Z" fill="#ffc53d"/><path d="M-15-78H15L0-54Z" fill="${S}"/><path d="M-38-120Q-66-104-54-66-36-72-32-96ZM38-120Q66-104 54-66 36-72 32-96Z" fill="${H}"/>${face}<path d="M-41-108Q-46-158 0-158T41-108Q34-126 0-128T-41-108Z" fill="${H}"/><path d="M-24-110Q-16-102-8-110M8-110Q16-102 24-110" stroke="${H}" stroke-width="4" fill="none" stroke-linecap="round"/></g><circle cx="500" cy="352" r="12" fill="${S}"/>
 <path d="M208 398Q400 352 592 398V500H208Z" fill="#2d6f8f"/><path d="M208 398Q400 352 592 398V422Q400 376 208 422Z" fill="#fff3d6"/><g fill="#5b9cb8"><circle cx="262" cy="448" r="7"/><circle cx="310" cy="478" r="7"/><circle cx="492" cy="478" r="7"/><circle cx="540" cy="448" r="7"/><circle cx="232" cy="484" r="7"/><circle cx="568" cy="484" r="7"/></g>
 <path d="M290 345Q270 405 336 418" stroke="#3f8a8a" stroke-width="26" fill="none" stroke-linecap="round"/><path d="M494 368Q508 412 468 420" stroke="#ffc53d" stroke-width="21" fill="none" stroke-linecap="round"/>
-<g transform="translate(402 422)rotate(-4)"><rect x="-56" y="-38" width="116" height="84" rx="6" fill="#0c1c40" opacity=".3"/><rect x="-54" y="-38" width="110" height="80" rx="5" fill="#fff8e6"/><rect x="-58" y="-42" width="110" height="78" rx="6" fill="${{trung:'#7d1f3f',giong:'#17604f',ngo:'#175273'}[book?.id]||'#c8281e'}"/><path d="M-46-42V36" stroke="#000" stroke-width="5" opacity=".2"/>${T?trong(4,-3,.2):moi.bia[book?.id]?.()||orange(4,-1,23)}</g><circle cx="344" cy="421" r="13" fill="${S}"/><circle cx="460" cy="421" r="11" fill="${S}"/>`)},
+<g transform="translate(402 422)rotate(-4)"><rect x="-56" y="-38" width="116" height="84" rx="6" fill="#0c1c40" opacity=".3"/><rect x="-54" y="-38" width="110" height="80" rx="5" fill="#fff8e6"/><rect x="-58" y="-42" width="110" height="78" rx="6" fill="${{trung:'#7d1f3f',giong:'#17604f',ngo:'#175273',kim:'#2f7a63',dbp:'#4d6430'}[book?.id]||'#c8281e'}"/><path d="M-46-42V36" stroke="#000" stroke-width="5" opacity=".2"/>${T?trong(4,-3,.2):moi.bia[book?.id]?.()||orange(4,-1,23)}</g><circle cx="344" cy="421" r="13" fill="${S}"/><circle cx="460" cy="421" r="11" fill="${S}"/>`)},
 hung:()=>{const g=++gid;return svg('Hai bạn nhỏ ngước nhìn Trần Quốc Toản cầm cờ giữa trời sáng, bên biển đường mang tên cậu',`<defs>${grad('hg'+g,'#f58f3c','#ffe3a0')}</defs><rect width="800" height="500" fill="url(#hg${g})"/><g fill="#fff1c4" opacity=".28">${[0,1,2,3,4,5,6,7,8,9].map(k=>`<path d="M400 190L345-460H455Z" transform="rotate(${k*36} 400 190)"/>`).join('')}</g><circle cx="400" cy="185" r="158" fill="#ffedb5" opacity=".6"/><circle cx="400" cy="185" r="130" fill="#fff8dd"/><path d="M0 375Q130 290 270 350T540 345T800 325V500H0Z" fill="#8fb58a"/>`+flag(438,292,1.15)+man(380,292,1.15,{mood:'ok',l:[-46,-62],r:[50,-74]})+orange(327,216,14)+`<g fill="#fff"><path d="M225 318Q222 292 252 292Q264 268 294 280Q318 262 342 280Q372 264 400 280Q430 262 458 280Q486 266 508 286Q548 282 552 318Z"/><path d="M60 150Q62 128 86 130Q104 108 128 126Q156 122 158 150ZM640 120Q642 98 666 100Q684 78 708 96Q736 92 738 120Z" opacity=".8"/></g><path d="M225 318Q300 298 385 308T552 318Z" fill="#f6dcae"/><path d="M0 420Q200 385 400 398T800 405V500H0Z" fill="#5b9160"/><path d="M0 462Q300 430 800 455V500H0Z" fill="#437548"/><path d="M400 450V372" stroke="#66727c" stroke-width="10" stroke-linecap="round"/><rect x="306" y="330" width="188" height="58" rx="8" fill="#fff"/><rect x="310" y="334" width="180" height="50" rx="5" fill="#1b4f9c"/><g fill="#fff" text-anchor="middle" font-family="'Be Vietnam Pro',system-ui,sans-serif" font-weight="600"><text x="400" y="352" font-size="13">Đường</text><text x="400" y="375" font-size="18" textLength="160" lengthAdjust="spacingAndGlyphs">TRẦN QUỐC TOẢN</text></g>`+sen(355,440,.75)+sen(445,440,.75)+sen(400,450,1)+be(268,474,1.05)+be(532,474,1.05,1))},
 huy:()=>svg('Huy hiệu Dũng cảm',`<rect width="800" height="500" fill="#ffc13d"/><g fill="#ffd672">${[0,1,2,3,4,5,6,7,8,9].map(i=>`<path d="M400 240L340-460H460Z" transform="rotate(${i*36} 400 240)"/>`).join('')}</g><path d="M330 320L290 450 345 425 375 465 405 340ZM470 320L510 450 455 425 425 465 395 340Z" fill="#b3261e"/><circle cx="400" cy="235" r="145" fill="#c8281e"/><circle cx="400" cy="235" r="122" fill="#1d6a8c"/>`+man(400,340,1.0,{mood:'joy',r:[42,-92]})+orange(442,240,15))};
 /* ---------- Truyện: sửa nội dung ở đây ---------- */
@@ -190,6 +192,8 @@ const books=[
 {pic:'huy',h:'Con nhận huy hiệu Dũng cảm!',t:['Con đã đi hết câu chuyện của Trần Quốc Toản.'],end:1,ask:'"Ngày ông bà còn nhỏ, có ai làm việc gì khiến ông bà thấy thật dũng cảm không ạ?"',note:'<p>Các chi tiết chính (hội Bình Than, quả cam, hơn nghìn người, lá cờ sáu chữ, vua làm văn tế) viết theo Đại Việt sử ký toàn thư, chưa đối chiếu lại bản in.</p><p>Chi tiết "vua ban cam" và "xông xuống bến gặp vua" thuộc các bản kể sau này nên không đưa vào truyện. Tuổi chính xác và nơi Quốc Toản hy sinh còn nhiều ý kiến. Tranh là minh họa, không phục dựng trang phục thời Trần.</p>'},sleep]}];
 const moi=self.truyenMoi?.({svg,grad,river,bank,flag,boat,man,blue,dan,land,nha,sleep})||{pics:{},truyen:[],bia:{}};
 Object.assign(pics,moi.pics);moi.truyen.forEach((b,k)=>books.splice(k*2,0,b));
+const moi3=self.truyenMoi3?.({svg,grad,flag,man,dan,nha,sen,be,sleep});
+if(moi3){const {pics:p3,truyen,bia,...ve}=moi3;Object.assign(pics,p3);Object.assign(moi.bia,bia);Object.assign(moi,ve);books.push(...truyen)}
 let book=null,pages=[],lamp=null,log={};
 try{log=JSON.parse(localStorage.getItem('cnm-log'))||{}}catch{}
 let i=0,done={},auto=false,run=0;
@@ -220,16 +224,32 @@ $('say').textContent=p.choice?p.choice[k][1]:ok?p.why:'Gần đúng rồi, con t
 const syn=window.speechSynthesis;let voices=[];const load=()=>{voices=syn?syn.getVoices():[]};
 if(syn){load();syn.addEventListener?.('voiceschanged',load)}
 const viet=()=>voices.find(v=>/^vi/i.test(v.lang));
-function stop(){run++;syn?.cancel();document.querySelectorAll('.now').forEach(e=>e.classList.remove('now'))}
-function read(els){stop();const me=run;let n=0;const go=()=>{if(me!==run)return;els.forEach(e=>e.classList.remove('now'));const e=els[n++];if(!e)return;
+/* giọng thu sẵn: giong/<truyện>-<trang>.mp3, mốc thời gian ở giong/moc.js */
+const GI=self.GIONG||{},au=new Audio();let tepNay='',cho=0,khoa=null;
+const tep=(n=i)=>pages[n].sleep?'ngu':pages[n].fork?'het':book.id+'-'+n;
+function read(els,a=0){const k=tep(),M=GI[k];if(!M)return mayDoc(els);stop();
+const me=run,s=M[a][0],e=M[a+els.length-1][1]+.15,hong=()=>{if(me!==run)return;if(viet())mayDoc(els);else{setAuto(false);stop();$('msg').textContent='Chưa tải được giọng đọc. Ba mẹ kiểm tra mạng rồi thử lại nhé!'}};
+if(tepNay!==k){tepNay=k;au.src='giong/'+k+'.mp3'}au.onerror=()=>{tepNay='';hong()};
+const chay=()=>{if(me!==run)return;if(Math.abs(au.currentTime-s)>.08)au.currentTime=s;au.play().catch(x=>x.name==='AbortError'||hong())};
+if(!a||au.readyState)chay();else au.addEventListener('loadedmetadata',chay,{once:true});
+const dem=setInterval(()=>{if(me!==run)return clearInterval(dem);if(au.seeking||(au.paused&&!au.ended))return;const t=au.currentTime,het=t>=e||au.ended;
+els.forEach((x,n)=>x.tagName==='SPAN'&&x.classList.toggle('now',!het&&t>=M[a+n][0]-.05&&t<M[a+n][1]+.1));if(het){clearInterval(dem);au.pause();xong(me)}},90)}
+/* đọc xong một trang thì tự sang trang sau */
+function xong(me){if(me!==run||!auto)return;const p=pages[i],sang=(ms,n)=>{cho=setTimeout(()=>{if(me===run&&auto)to(n)},ms)};
+if(p.sleep)return setAuto(false);
+if(p.fork){$('msg').textContent='Nếu con chưa chọn, mình sẽ chúc con ngủ ngon nhé.';return sang(12000,pages.length-1)}
+if($('next').disabled){if(p.choice){$('msg').textContent='Con chọn đi nào! Nếu con chưa chọn, truyện sẽ tự kể tiếp.';sang(12000,i+1)}return}
+sang(1500,i+1)}
+function stop(){run++;clearTimeout(cho);au.pause();syn?.cancel();document.querySelectorAll('.now').forEach(e=>e.classList.remove('now'))}
+function mayDoc(els){stop();const me=run;let n=0;const go=()=>{if(me!==run)return;els.forEach(e=>e.classList.remove('now'));const e=els[n++];if(!e)return xong(me);
 if(e.tagName==='SPAN')e.classList.add('now');const u=new SpeechSynthesisUtterance(e.textContent);u.lang='vi-VN';u.voice=viet();u.rate=.88;u.onend=go;u.onerror=()=>{if(me===run)els.forEach(x=>x.classList.remove('now'))};syn.speak(u)};go()}
 const readPage=()=>read([...document.querySelectorAll('#txt h1 span,#txt h2 span,#txt p>span,#opts button')]);
-function setAuto(v){auto=v;$('voice').textContent=v?'Tắt đọc':'Máy đọc';$('voice').setAttribute('aria-pressed',v)}
-$('voice').onclick=()=>{if(auto){setAuto(false);stop();return}load();if(!viet()){$('msg').textContent='Máy này chưa có giọng đọc tiếng Việt. Cha mẹ đọc cho bé nghe nhé!';return}$('msg').textContent='';setAuto(true);readPage()};
-function to(n){stop();i=n;draw();scrollTo(0,0);if(auto)readPage()}
+function setAuto(v){auto=v;if(v)navigator.wakeLock?.request('screen').then(l=>{auto?khoa=l:l.release()}).catch(()=>{});else{khoa?.release();khoa=null}$('voice').textContent=v?'Tắt đọc':'Máy đọc';$('voice').setAttribute('aria-pressed',v)}
+$('voice').onclick=()=>{if(auto){setAuto(false);stop();return}load();if(!self.GIONG&&!viet()){$('msg').textContent='Máy này chưa có giọng đọc tiếng Việt. Cha mẹ đọc cho bé nghe nhé!';return}$('msg').textContent='';setAuto(true);readPage();if(navigator.serviceWorker?.controller)pages.forEach((_,n)=>fetch('giong/'+tep(n)+'.mp3').catch(()=>{}))};
+function to(n){stop();$('msg').textContent='';i=n;draw();scrollTo(0,0);if(auto)readPage()}
 $('back').onclick=()=>i&&to(pages[i].sleep?pages.findIndex(p=>p.fork):i-1);
 $('next').onclick=()=>{if(i===pages.length-1)finish();else to(i+1)};
-$('txt').onclick=e=>{if(e.target.id==='bed')return to(pages.length-1);const b=e.target.closest('#opts button');if(!b)return;const p=pages[i];if(p.opts&&done[i]===p.a)return;stop();done[i]=+b.dataset.k;draw();document.querySelector(`#opts [data-k="${done[i]}"]`).focus({preventScroll:true});if(auto)read([$('say')])};
+$('txt').onclick=e=>{if(e.target.id==='bed')return to(pages.length-1);const b=e.target.closest('#opts button');if(!b)return;const p=pages[i];if(p.opts&&done[i]===p.a)return;stop();$('msg').textContent='';done[i]=+b.dataset.k;draw();document.querySelector(`#opts [data-k="${done[i]}"]`).focus({preventScroll:true});$('say').scrollIntoView({block:'center'});if(auto)read([$('say')],1+p.t.length+(p.opts||p.choice).length+(p.choice?done[i]:done[i]===p.a?0:1))};
 const hot=window.claude?.hot;hot?.snapshot?.(store);
 const start=d=>{lamp=d?.lamp??null;light();d?.b?open_(d.b,d.i,d.done||{}):home()};
 hot?.ready?hot.ready(start):start(hot?.data);
